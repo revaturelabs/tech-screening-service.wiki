@@ -3,6 +3,7 @@ This service is responsible for managing screenings. A screening is an interview
 ![ERD Diagram](https://www.lucidchart.com/publicSegments/view/d917950b-7241-47d5-98fb-f7edad32d4ec/image.jpeg)
 
 #Testing
+
 JUnit tests were written to test each entity's service implementations. Due to refactoring of the Caliber entities, we needed a way to know whether our refactors were functioning properly and the behavior of the entities was anticipated (proper insertions, deletions, updates, etc. within the database). These tests are available in the /src/test/java/com/revature/caliber/services directory.
 
 RestAssured tests were written to test the functionality of our controller endpoints. The tests are available in the following directory: /src/test/java/com/revature/caliber/controllers.
