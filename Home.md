@@ -1,6 +1,11 @@
 # Caliber Screening Service
 This service is responsible for managing screenings. A screening is an interview with a potential candidate to determine if they would make a good associate. A screening consists of a series of questions that a screener scores. Candidates are also evaluated on their soft skill abilities.
 
+# Data persistence
+This application currently uses an in-memory H2 database. Necessary data to create & populate this database lives in src/main/resources/data.sql.
+
+From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html): “Be careful when switching from in-memory to a ‘real’ database that you do not make assumptions about the existence of the tables and data in the new platform. . . In a JPA-based app, you can choose to let Hibernate create the schema or use schema.sql, but you cannot do both. Make sure to disable spring.jpa.hibernate.ddl-auto if you use schema.sql.”
+
 # Entity Relational Diagram
 ![ERD Diagram](https://www.lucidchart.com/publicSegments/view/d917950b-7241-47d5-98fb-f7edad32d4ec/image.jpeg)
 
