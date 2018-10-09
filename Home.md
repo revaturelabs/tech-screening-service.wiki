@@ -10,7 +10,6 @@ From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/
 ![ERD Diagram](https://www.lucidchart.com/publicSegments/view/d917950b-7241-47d5-98fb-f7edad32d4ec/image.jpeg)
 
 # Documentation
-* [Javadoc](https://htmlpreview.github.io/?https://github.com/revaturelabs/tech-screening-service/blob/1805-showcase/doc/index.html)
 
 ### How to generate Javadocs
 1. Navigate to the project folder with a terminal (Git Bash on Windows)
