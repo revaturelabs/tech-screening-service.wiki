@@ -1,5 +1,7 @@
 # Caliber Screening Service
 This service is responsible for managing screenings. A screening is an interview with a potential candidate to determine if they would make a good associate. A screening consists of a series of questions that a screener scores. Candidates are also evaluated on their soft skill abilities.
+
+# Entity Relational Diagram
 ![ERD Diagram](https://www.lucidchart.com/publicSegments/view/d917950b-7241-47d5-98fb-f7edad32d4ec/image.jpeg)
 
 # Testing
