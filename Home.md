@@ -10,6 +10,24 @@ From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/
 ![ERD Diagram](https://www.lucidchart.com/publicSegments/view/d917950b-7241-47d5-98fb-f7edad32d4ec/image.jpeg)
 
 # Documentation
+### Making controller endpoints
+Any DELETE, PUT, PATCH request should always be validated before action. Each should have proper error status code. This is important as the front end will be relying on the HTTP Status on what to do.
+**Consistency is key**
+
+
+The current design of our REST API service is as follow. [References](https://restfulapi.net/resource-naming/)
+
+* GET request should be:
+`/collection/{id}`
+* PUT request should be:
+`/collection/{id}`
+* DELETE request should be:
+`/collection/{id}`
+
+For multiple GET/DELETE (if needed), please advice using parameter
+`/collection?id={id1},{id2}`
+
+PATCH request should be implemented as needed; PATCH can be used to do multiple update and delete(if need)
 
 ### How to generate Javadocs
 1. Navigate to the project folder with a terminal (Git Bash on Windows)
@@ -22,8 +40,9 @@ From the [spring documentation](https://docs.spring.io/spring-boot/docs/current/
 5. Open index.html in the doc folder.
 
 # Testing
+All tests should test for both success and failure. 
 
-JUnit tests were written to test each entity's service implementations. Due to refactoring of the Caliber entities, we needed a way to know whether our refactors were functioning properly and the behavior of the entities was anticipated (proper insertions, deletions, updates, etc. within the database). These tests are available in the /src/test/java/com/revature/caliber/services directory.
+JUnit tests were written to test each entity's service implementations. Due to refactoring of the Caliber entities, we needed a way to know whether our refactors were functioning properly and the behavior of the entities was anticipated (proper insertions, deletions, updates, etc. within the database). The tests are available in the /src/test/java/com/revature/caliber/services
 
 RestAssured tests were written to test the functionality of our controller endpoints. The tests are available in the following directory: /src/test/java/com/revature/caliber/controllers.
 
