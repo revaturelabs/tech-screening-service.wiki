@@ -1,4 +1,4 @@
-# Caliber Screening Service
+# Screening Service
 This service is responsible for managing screenings. A screening is an interview with a potential candidate to determine if they would make a good associate. A screening consists of a series of questions that a screener scores. Candidates are also evaluated on their soft skill abilities.
 
 # Data persistence
@@ -44,5 +44,5 @@ All tests should test for both success and failure.
 
 JUnit tests were written to test each entity's service implementations. Due to refactoring of the Caliber entities, we needed a way to know whether our refactors were functioning properly and the behavior of the entities was anticipated (proper insertions, deletions, updates, etc. within the database). The tests are available in the /src/test/java/com/revature/caliber/services
 
-RestAssured tests were written to test the functionality of our controller endpoints. The tests are available in the following directory: /src/test/java/com/revature/caliber/controllers.
+RestAssured tests were written to test the functionality of our controller endpoints. The tests are available in the following directory: /src/test/java/com/revature/screenforce/controllers.
 
