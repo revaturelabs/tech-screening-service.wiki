@@ -46,3 +46,18 @@ JUnit tests were written to test each entity's service implementations. Due to r
 
 RestAssured tests were written to test the functionality of our controller endpoints. The tests are available in the following directory: /src/test/java/com/revature/screenforce/controllers.
 
+==========================================================================================================================
+
+JACOCO/EMMA
+
+The dependencies for JACOCO should be placed in the pom.xml 
+To run the tests you can run the application with Maven Clean or within the terminal where the project is located. 
+To do this input ==> mvn clean test
+You will need to have your maven installed and integrated into your environments. 
+
+Sonar Cloud
+
+The dependencies and plugin should be placed within the pom.xml
+To run the tests from the terminal use ==> mvn clean verify -P sonar \-Dsonar.host.url=https://sonarcloud.io \-Dsonar.organization=revaturelabs-screenforce \-Dsonar.login={Login}
+Replace {Login} with your specific key or one that is provided to you.
+
